@@ -1,0 +1,2 @@
+# cuong
+để gemini đọc 
